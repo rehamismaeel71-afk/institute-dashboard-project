@@ -1,0 +1,147 @@
+.dashboardLayout {
+  display: flex;
+  min-height: 100vh;
+  background: #f7f7fb;
+}
+
+.mainContent {
+  flex: 1;
+  min-width: 0;
+}
+
+.dashboardContent {
+  padding: 34px 40px;
+}
+
+.dashboardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 36px;
+}
+
+.title {
+  margin: 0;
+  color: #151b3d;
+  font-size: 32px;
+}
+
+.welcomeText {
+  margin: 10px 0 0;
+  color: #9a9aba;
+  font-size: 16px;
+}
+
+.addStudentButton {
+  border: none;
+  border-radius: 15px;
+  padding: 16px 25px;
+  background: #df6e9f;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(223, 110, 159, 0.22);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+
+.studentsSection {
+  margin-top: 32px;
+  padding: 28px;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(41, 37, 78, 0.05);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.sectionTitle {
+  margin: 0;
+  color: #151b3d;
+  font-size: 21px;
+}
+
+.sectionDescription {
+  margin: 6px 0 0;
+  color: #9a9aba;
+  font-size: 14px;
+}
+
+.viewAllButton {
+  border: none;
+  background: transparent;
+  color: #df6e9f;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.studentsTable {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 620px;
+}
+
+.studentsTable th {
+  padding: 14px 12px;
+  border-bottom: 1px solid #eeeeF5;
+  color: #9a9aba;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-align: left;
+}
+
+.studentsTable td {
+  padding: 18px 12px;
+  border-bottom: 1px solid #f1f1f6;
+  color: #62627a;
+  font-size: 14px;
+}
+
+.studentsTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.studentName {
+  color: #151b3d !important;
+  font-weight: 700;
+}
+
+.status {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 6px 11px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.activeStatus {
+  background: #e7f8ef;
+  color: #2d9b62;
+}
+
+.pendingStatus {
+  background: #fff3db;
+  color: #c78518;
+}
+.statsSection {
+  margin-bottom: 32px;
+}

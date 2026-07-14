@@ -1,0 +1,92 @@
+.navbar {
+  height: 74px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 34px;
+  box-sizing: border-box;
+  background: #ffffff;
+  border-bottom: 1px solid #ececf4;
+}
+
+.left,
+.right,
+.profile {
+  display: flex;
+  align-items: center;
+}
+
+.left {
+  gap: 28px;
+}
+
+.right {
+  gap: 18px;
+}
+
+.menuButton,
+.notification {
+  position: relative;
+  border: none;
+  background: transparent;
+  color: #6c7192;
+  cursor: pointer;
+}
+
+.menuButton {
+  font-size: 25px;
+}
+
+.search {
+  width: 405px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 14px 0 16px;
+  box-sizing: border-box;
+  border: 1px solid #e1e2ec;
+  border-radius: 11px;
+  color: #8e92ae;
+  font-size: 14px;
+}
+
+.search svg {
+  font-size: 20px;
+}
+
+.notification {
+  font-size: 24px;
+}
+
+.notificationDot {
+  position: absolute;
+  top: 1px;
+  right: 1px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #df6e9f;
+}
+
+.profile {
+  gap: 10px;
+  color: #151b3d;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.profile > svg {
+  color: #6c7192;
+  font-size: 17px;
+}
+
+.avatar {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #df6e9f;
+  color: white;
+}

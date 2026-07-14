@@ -1,0 +1,105 @@
+.sidebar {
+  width: 255px;
+  min-height: 100vh;
+  padding: 28px 14px 22px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  background: #151b3d;
+  color: white;
+}
+
+.brand {
+  padding: 0 12px 28px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.logo {
+  margin: 0;
+  font-size: 27px;
+}
+
+.logo span {
+  color: #ec6f9f;
+}
+
+.brand p {
+  margin: 6px 0 0;
+  color: #c5c7dc;
+  font-size: 13px;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.navItem {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 16px;
+  background: transparent;
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+}
+
+.navItem svg {
+  font-size: 22px;
+}
+
+.navItem:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.active {
+  background: #df6e9f;
+  font-weight: 700;
+}
+
+.user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+  padding: 20px 10px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #df6e9f;
+  font-weight: 700;
+}
+
+.userInfo {
+  flex: 1;
+}
+
+.userInfo p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.userInfo span {
+  color: #aeb2ce;
+  font-size: 12px;
+}
+
+.chevron {
+  color: #c5c7dc;
+  font-size: 18px;
+}
