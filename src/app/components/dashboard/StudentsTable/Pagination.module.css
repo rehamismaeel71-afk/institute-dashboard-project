@@ -1,0 +1,29 @@
+.paginationWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.paginationButton {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  background: #df6e9f;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.paginationButton:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.pageInfo {
+  color: #62627a;
+  font-size: 13px;
+  font-weight: 700;
+}

@@ -1,7 +1,22 @@
-export default function DashboardLayout({ children }) {
+import Sidebar from "../components/layout/Sidebar/Sidebar";
+import Navbar from "../components/layout/Navbar/Navbar";
+
+export default function DashboardLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
   return (
-    <section>
-      {children}
-    </section>
+    <div style={{ display: "flex", minHeight: "100vh" }}>
+      <Sidebar />
+
+      <div style={{ flex: 1 }}>
+        <Navbar />
+
+        <main>
+          {children}
+        </main>
+      </div>
+    </div>
   );
 }

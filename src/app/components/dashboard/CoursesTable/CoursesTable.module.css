@@ -1,0 +1,141 @@
+.tableWrapper {
+  overflow-x: auto;
+  border-radius: 18px;
+}
+
+.coursesTable {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+}
+
+.coursesTable th {
+  padding: 14px 12px;
+  border-bottom: 1px solid #eeeef5;
+  color: #9a9aba;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: left;
+  letter-spacing: 0.4px;
+}
+
+.coursesTable td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #f1f1f6;
+  color: #62627a;
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+.coursesTable tbody tr {
+  transition: background 0.22s ease, transform 0.22s ease;
+}
+
+.coursesTable tbody tr:hover {
+  background: #fafafe;
+}
+
+.courseName {
+  color: #151b3d;
+  font-weight: 700;
+}
+
+.emptyState {
+  display: grid;
+  place-items: center;
+  gap: 6px;
+  min-height: 220px;
+  padding: 24px;
+  text-align: center;
+  border: 1px dashed #e6dbe4;
+  border-radius: 18px;
+  background: #fcf9fb;
+}
+
+.emptyTitle {
+  margin: 0;
+  color: #151b3d;
+  font-size: 18px;
+}
+
+.emptyDescription {
+  margin: 0;
+  color: #9a9aba;
+  font-size: 14px;
+}
+
+.skeletonBlock {
+  border-radius: 999px;
+  background: linear-gradient(90deg, #f1edf4 25%, #fbf9fd 50%, #f1edf4 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite linear;
+}
+
+.skeletonLine {
+  height: 12px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #f1edf4 25%, #fbf9fd 50%, #f1edf4 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite linear;
+}
+
+.skeletonBadge {
+  width: 78px;
+  height: 28px;
+}
+
+.nameSkeleton {
+  width: 140px;
+}
+
+.instructorSkeleton {
+  width: 145px;
+}
+
+.countSkeleton {
+  width: 58px;
+}
+
+.durationSkeleton {
+  width: 90px;
+}
+
+.actionsSkeleton {
+  width: 60px;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.active {
+  background: #e7f8ef;
+  color: #2d9b62;
+}
+
+.upcoming {
+  background: #fff3db;
+  color: #c78518;
+}
+
+.archived {
+  background: #ecebff;
+  color: #5f56d9;
+}

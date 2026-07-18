@@ -1,0 +1,59 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(18, 20, 39, 0.52);
+}
+
+.modal {
+  width: min(100%, 420px);
+  padding: 22px;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 24px 60px rgba(22, 27, 54, 0.24);
+}
+
+.header {
+  margin-bottom: 10px;
+}
+
+.title {
+  margin: 0;
+  color: #151b3d;
+  font-size: 20px;
+}
+
+.message {
+  margin: 0 0 20px;
+  color: #62627a;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.cancelButton,
+.confirmButton {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cancelButton {
+  background: #f3f4fb;
+  color: #151b3d;
+}
+
+.confirmButton {
+  background: #d63c4a;
+  color: #ffffff;
+}

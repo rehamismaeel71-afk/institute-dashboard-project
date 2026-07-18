@@ -1,0 +1,28 @@
+.sortField {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.sortLabel {
+  color: #9a9aba;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.sortSelect {
+  width: min(260px, 100%);
+  border: 1px solid #ececf5;
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: #ffffff;
+  color: #151b3d;
+  font-size: 14px;
+  outline: none;
+}
+
+.sortSelect:focus {
+  border-color: #df6e9f;
+  box-shadow: 0 0 0 3px rgba(223, 110, 159, 0.12);
+}

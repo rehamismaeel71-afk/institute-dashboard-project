@@ -1,0 +1,157 @@
+.container {
+  padding: 24px;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(41, 37, 78, 0.05);
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.title {
+  margin: 0;
+  color: #151b3d;
+  font-size: 21px;
+}
+
+.subtitle {
+  margin: 6px 0 0;
+  color: #9a9aba;
+  font-size: 14px;
+}
+
+.viewAllButton {
+  border: none;
+  background: transparent;
+  color: #df6e9f;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.studentList {
+  display: grid;
+  gap: 12px;
+  max-height: 360px;
+  margin: 0;
+  padding: 0 4px 0 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.studentList::-webkit-scrollbar {
+  width: 8px;
+}
+
+.studentList::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: #e4d9e5;
+}
+
+.studentItem {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: #f8f8fc;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+}
+
+.studentItem:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(31, 34, 72, 0.08);
+  background: #ffffff;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.studentInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.studentName {
+  margin: 0;
+  color: #151b3d;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.studentCourse {
+  margin: 4px 0 0;
+  color: #9a9aba;
+  font-size: 13px;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.active {
+  background: #e7f8ef;
+  color: #2d9b62;
+}
+
+.pending {
+  background: #fff3db;
+  color: #c78518;
+}
+
+.review {
+  background: #ecebff;
+  color: #5f56d9;
+}
+
+@media (max-width: 768px) {
+  .headerRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .studentItem {
+    align-items: flex-start;
+  }
+
+  .statusBadge {
+    align-self: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 18px;
+  }
+
+  .studentItem {
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .avatar {
+    width: 42px;
+    height: 42px;
+  }
+
+  .studentName {
+    font-size: 14px;
+  }
+}

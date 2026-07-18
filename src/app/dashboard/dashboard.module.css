@@ -71,7 +71,7 @@
 .sectionTitle {
   margin: 0;
   color: #151b3d;
-  font-size: 21px;
+  font-size: 21px; 
 }
 
 .sectionDescription {
@@ -144,4 +144,20 @@
 }
 .statsSection {
   margin-bottom: 32px;
+}
+
+.overviewSection {
+  margin-bottom: 32px;
+}
+
+.courseOverviewGrid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  .courseOverviewGrid {
+    grid-template-columns: 1fr;
+  }
 }

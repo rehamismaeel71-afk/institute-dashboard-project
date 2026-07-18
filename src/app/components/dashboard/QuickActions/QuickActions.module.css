@@ -1,0 +1,58 @@
+.container {
+  padding: 24px;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(41, 37, 78, 0.05);
+}
+
+.headerRow {
+  margin-bottom: 18px;
+}
+
+.title {
+  margin: 0;
+  color: #151b3d;
+  font-size: 21px;
+}
+
+.subtitle {
+  margin: 6px 0 0;
+  color: #9a9aba;
+  font-size: 14px;
+}
+
+.actionsGrid {
+  display: grid;
+  gap: 12px;
+}
+
+.actionCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 16px 18px;
+  border: 1px solid #f1f1f6;
+  border-radius: 16px;
+  background: #f8f8fc;
+  color: #151b3d;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, background 0.22s ease;
+}
+
+.actionCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(31, 34, 72, 0.08);
+  background: #ffffff;
+}
+
+.actionLabel {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.actionDescription {
+  color: #9a9aba;
+  font-size: 13px;
+}

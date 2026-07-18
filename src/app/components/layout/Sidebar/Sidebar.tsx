@@ -1,3 +1,4 @@
+import Link from "next/link";
 import {
   HiOutlineSquares2X2,
   HiOutlineUserGroup,
@@ -11,13 +12,13 @@ import {
 import styles from "./Sidebar.module.css";
 
 const items = [
-  { label: "Dashboard", icon: HiOutlineSquares2X2, active: true },
-  { label: "Students", icon: HiOutlineUserGroup },
-  { label: "Teachers", icon: HiOutlineAcademicCap },
-  { label: "Courses", icon: HiOutlineBookOpen },
-  { label: "Attendance", icon: HiOutlineCalendarDays },
-  { label: "Reports", icon: HiOutlineChartBar },
-  { label: "Settings", icon: HiOutlineCog6Tooth },
+  { label: "Dashboard", icon: HiOutlineSquares2X2, href: "/dashboard", active: true },
+  { label: "Students", icon: HiOutlineUserGroup, href: "/students" },
+  { label: "Teachers", icon: HiOutlineAcademicCap, href: "/teachers" },
+  { label: "Courses", icon: HiOutlineBookOpen, href: "/courses" },
+  { label: "Attendance", icon: HiOutlineCalendarDays, href: "/attendance" },
+  { label: "Reports", icon: HiOutlineChartBar, href: "/reports" },
+  { label: "Settings", icon: HiOutlineCog6Tooth, href: "/settings" },
 ];
 
 export default function Sidebar() {
@@ -35,16 +36,15 @@ export default function Sidebar() {
           const Icon = item.icon;
 
           return (
-            <button
+            <Link
               key={item.label}
-              type="button"
+              href={item.href}
               className={`${styles.navItem} ${item.active ? styles.active : ""}`}
             >
               <Icon />
               {item.label}
-            </button>
+            </Link>
           );
-          
         })}
       </nav>
 
